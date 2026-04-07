@@ -41,6 +41,13 @@ Businesses receive large volumes of customer feedback, but analyzing this data m
 
 ---
 
+## 📊 Results
+- Successfully classified customer feedback into positive, negative, and neutral sentiments  
+- Generated insights that highlight customer satisfaction trends  
+- Visualized sentiment distribution using charts and dashboards
+
+---
+
 ## 📈 Features
 - Automated sentiment classification  
 - Easy-to-understand visualization  
